@@ -1,0 +1,18 @@
+# Build artifacts
+build/
+*.o
+*.so
+*.a
+*.dll
+*.exe
+*.out
+
+# Generated files
+congestion_data.csv
+congestion_heatmap.png
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
